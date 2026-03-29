@@ -15,3 +15,8 @@ wheels/
 # Google credentials
 credentials.json
 token.json
+
+# Inbox Summary
+summary.txt
+emails_fetched.json
+Inbox_Summary/
